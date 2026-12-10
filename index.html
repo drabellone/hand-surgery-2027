@@ -50,6 +50,7 @@
     @media(max-width:680px){.shell{width:calc(100% - 40px)}.draft-note{font-size:.8125rem;padding:9px 17px}.masthead{padding:20px 0;align-items:flex-start}.masthead-name{font-size:.875rem}.masthead-name span{display:block;font-size:.8125rem;margin-top:1px}.nav{gap:14px;font-size:.8125rem;padding-top:2px}.nav .desktop-link{display:none}.layout{display:block;padding-top:32px}.profile{position:static;display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 19px;margin-bottom:32px}.avatar{width:72px;height:72px;grid-column:1;grid-row:1/4;margin:4px 0 0}.avatar span{font-size:1.8rem;letter-spacing:-2px}.profile .eyebrow{display:none}h1{font-size:2.1rem;margin:0 0 12px;grid-column:2;line-height:1.05}h1 .credential{font-size:.8125rem;display:inline;margin:0 0 0 6px;letter-spacing:0}.specialty{grid-column:2;font-size:.875rem;margin:0 0 13px}.specialty span{display:inline}.specialty span+span::before{content:' · '}.profile-instagram{grid-column:2;font-size:.875rem;gap:7px}.profile-rule,.profile-caption{display:none}.feature{border-radius:14px;padding:25px 24px}.feature .eyebrow{font-size:.75rem;margin-bottom:13px}.feature h2{font-size:2rem;line-height:1.12}.feature p:not(.eyebrow){font-size:.9375rem}.section{margin-bottom:32px}h2{font-size:1.8rem}.poster{padding-top:2px;padding-bottom:28px}.poster h2{font-size:1.68rem;line-height:1.2}.poster .eyebrow{font-size:.75rem}.poster .byline{font-size:.875rem}.button{font-size:.875rem;padding:11px 15px}.section-intro{font-size:.9375rem}.section-heading{align-items:center}.section-heading h2{margin-bottom:10px}.count{font-size:.8125rem}.connect h2{font-size:1.8rem}.footer{display:block;padding:24px 0}.footer p+p{margin-top:8px}.references{padding-left:23px}.references li{padding-left:5px}.doi-code{font-size:.8125rem}.connect .actions .button{flex:1}.section:target{scroll-margin-top:20px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     @media print{.draft-note,.nav,.actions,.ref-tools,.toast,.skip{display:none!important}.layout{display:block}.profile{position:static}.avatar{display:none}.shell{width:100%}.feature{background:#fff;color:var(--ink);border:1px solid var(--ink)}.feature p:not(.eyebrow),.feature .eyebrow{color:var(--ink)}.references li{break-inside:avoid}.footer{font-size:12px}}
+    .poster-figure{margin:0 0 20px}.poster-preview{display:block;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:#fff}.poster-preview img{display:block;width:100%;height:auto}.poster-preview:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.poster-figure figcaption{font-size:.8125rem;color:var(--muted);margin-top:9px}
   </style>
 </head>
 <body>
@@ -87,7 +88,17 @@
           <p class="eyebrow">Conference poster · 2027</p>
           <h2 id="poster-title">Clinical Outcomes and Treatment Failure Following Thumb Carpometacarpal Denervation</h2>
           <p class="byline">María Belén Bellone Cecchin, MD, et al.<br>Research conducted at Mayo Clinic, Rochester, Minnesota.</p>
-          <div class="actions"><a class="button secondary" href="#references" id="explore-references">Explore the references</a></div>
+          <figure class="poster-figure">
+            <a class="poster-preview" href="assets/conference-poster.pdf" target="_blank" rel="noopener" aria-label="Open the full conference poster (PDF)">
+              <img src="assets/poster-preview.webp" width="1400" height="788" loading="lazy" decoding="async" alt="Complete scientific poster: Clinical Outcomes and Treatment Failure Following Thumb Carpometacarpal Denervation.">
+            </a>
+            <figcaption>Conference poster · Tap or click to open the full-size PDF.</figcaption>
+          </figure>
+          <div class="actions">
+            <a class="button" href="assets/conference-poster.pdf" target="_blank" rel="noopener">View full poster</a>
+            <a class="button secondary" href="assets/conference-poster.pdf" download="Bellone-Cecchin-Conference-Poster.pdf">Download PDF</a>
+            <a class="button secondary" href="#references" id="explore-references">Explore the references</a>
+          </div>
         </section>
         <section class="section" id="references" aria-labelledby="references-title">
           <div class="section-heading"><h2 id="references-title">Scientific references</h2><span class="count">15 sources</span></div>
