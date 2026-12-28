@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b6664">
+<meta property="og:title" content="Traumatología para R1 · Resumen visual">
+<meta property="og:description" content="Seis áreas de traumatología de adultos para repasar en la guardia.">
+<meta property="og:image" content="https://drabellone.github.io/hand-surgery-2027/traumatologia-r1/atlas.jpg">
+<meta property="og:image:alt" content="Ilustraciones de las seis áreas de estudio">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230b6664'/%3E%3Ctext x='6' y='33' font-family='Georgia' font-size='26' font-weight='bold' fill='white'%3ER1%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traumatología para R1 · Resumen visual de guardia</title>
+<meta name="description" content="Seis lesiones que puedes pasar por alto en una guardia de traumatología de adultos. Compara la exploración, la trampa clínica y la decisión inicial.">
+<link rel="stylesheet" href="kit.css">
+<script defer src="kit.js"></script>
+<style>
+  .rs {
+    --rs-ocean:#086b69; --rs-navy:#142f43; --rs-red:#ad3925;
+    --rs-faint:#cadad9; --rs-gold:#ffe39a;
+    max-width:1160px; width:calc(100% - 40px); margin:32px auto;
+    font-family:'Segoe UI',system-ui,sans-serif; color:var(--rs-navy);
+    background:white; padding:clamp(24px,3vw,44px); border:1px solid #d9e3e0;
+    line-height:1.4; font-size:16px; text-align:left;
+  }
+  .rs h1,.rs h2,.rs h3,.rs p,.rs aside,.rs div,.rs dl,.rs dt,.rs dd,.rs article,.rs section {margin:0;padding:0}
+  .rs a {color:var(--rs-ocean);text-underline-offset:3px;font-weight:600}
+  .rs a:hover {text-decoration-thickness:2px}
+  .rs a:focus-visible {outline:3px solid #076864;outline-offset:4px}
+  .rs .rs-supra,.rs .rs-head,.rs .rs-name {display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .rs .rs-supra {color:var(--rs-ocean);font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.12em}
+  .rs .rs-save {display:inline-flex;align-items:center;gap:6px;text-transform:none;letter-spacing:normal;font-size:15px;text-decoration:none;min-height:40px}
+  .rs-save:hover span {text-decoration:underline}
+  .rs .rs-head {margin:5px 0 18px;align-items:baseline;flex-wrap:wrap}
+  .rs h1 {font:700 clamp(33px,4.15vw,52px)/1.09 Georgia,serif;letter-spacing:-.042em}
+  .rs .rs-question {font:400 clamp(22px,2.4vw,29px)/1.1 Kalam,'Segoe Print',cursive;color:var(--rs-ocean);padding:0 4px;position:relative;isolation:isolate}
+  .rs-question:before {content:'';position:absolute;inset:56% -2px 13%;z-index:-1;background:var(--rs-gold);transform:rotate(-1.6deg) skewX(-11deg);border-radius:22% 8% 16% 6%}
+  .rs .rs-start {padding:14px 18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;background:#e9f5f1;border-top:2px solid var(--rs-ocean);font-size:15px}
+  .rs-start p+p {border-left:1px solid #c1d8d2;padding-left:18px}
+  .rs-start b {display:block;color:var(--rs-ocean);margin-bottom:2px;font-size:1.08em}
+  .rs .rs-row {display:grid;grid-template-columns:clamp(104px,11.4vw,143px) 1fr;align-items:center;gap:clamp(16px,2vw,28px);padding:12px 0;break-inside:avoid}
+  .rs-row+.rs-row {border-top:1px solid var(--rs-faint)}
+  .rs .rs-img {width:100%;aspect-ratio:1;background-image:url('atlas.jpg');background-size:300% 200%;background-position:var(--rs-pos);background-repeat:no-repeat}
+  .rs .rs-name {margin-bottom:6px}
+  .rs h2 {font:700 23px/1.25 Georgia,serif;letter-spacing:-.025em}
+  .rs h2 small {font:400 1em/1 Kalam,'Segoe Print',cursive;letter-spacing:-.04em;color:var(--rs-ocean);margin-right:.5em}
+  .rs .rs-links {display:flex;align-items:center;gap:15px;font-size:14px;line-height:1.2}
+  .rs-links a {padding:8px 0;white-space:nowrap}
+  .rs .rs-data {display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:clamp(14px,2vw,26px)}
+  .rs .rs-data dt {text-transform:uppercase;font-size:.73em;font-weight:700;letter-spacing:.11em;color:#466074;margin-bottom:3px}
+  .rs .rs-data dt span {display:inline;color:#745112;box-shadow:inset 0 -.48em 0 #ffebaf}
+  .rs .rs-data div:last-child dt {color:var(--rs-ocean)}
+  .rs .rs-data dd {text-wrap:pretty}
+  .rs .rs-data dd strong {font-weight:650}
+  .rs .rs-alert {padding:13px 16px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:#fdeee8;border-left:4px solid var(--rs-red);font-size:15px}
+  .rs .rs-alert h2 {display:flex;gap:10px;align-items:center;font:700 18px/1.2 'Segoe UI',system-ui,sans-serif;color:var(--rs-red);letter-spacing:normal}
+  .rs-alert svg {flex:none}
+  .rs .rs-credit {margin-top:14px;display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#4e6473;flex-wrap:wrap}
+  .rs .rs-print {display:none}
+  @media screen and (max-width:990px) {
+    .rs .rs-head {gap:12px;align-items:center}
+    .rs .rs-alert {gap:12px;grid-template-columns:1fr}
+    .rs {font-size:15px}
+  }
+  @media screen and (max-width:800px) {
+    .rs {max-width:650px;width:calc(100% - 24px);margin:16px auto;padding:22px 20px;font-size:16px}
+    .rs .rs-supra {font-size:11px;letter-spacing:.08em}
+    .rs .rs-save {font-size:14px}
+    .rs .rs-start {display:block;padding:14px 16px;font-size:15px}
+    .rs .rs-start p+p {padding:0;margin-top:9px;border:none}
+    .rs .rs-start b {display:inline;font-size:1em}
+    .rs .rs-row {padding:18px 0 12px;grid-template-columns:minmax(76px,22%) minmax(0,1fr);gap:10px}
+    .rs .rs-entry {display:contents}
+    .rs .rs-name {display:contents}
+    .rs .rs-links {grid-column:1/-1;grid-row:3;justify-content:flex-end;gap:26px;font-size:15px}
+    .rs h2 {font-size:clamp(21px,5.6vw,27px);text-wrap:balance}
+    .rs h2 small {display:block;font-size:.92em;margin-bottom:6px}
+    .rs-links a {padding:13px 0}
+    .rs .rs-data {grid-column:1/-1;grid-row:2;grid-template-columns:1fr;gap:10px}
+    .rs .rs-data div {display:grid;grid-template-columns:105px 1fr;gap:5px}
+    .rs .rs-data dt {margin-top:4px;font-size:11.5px;letter-spacing:.055em}
+  }
+  @media screen and (max-width:450px) {
+    .rs {width:100%;margin:0 auto;border:0;padding:18px}
+    .rs .rs-head {margin-top:6px;gap:10px}
+    .rs .rs-supra {letter-spacing:.055em}
+    .rs .rs-supra>span {max-width:154px}
+    .rs .rs-data div {display:block}
+    .rs .rs-data dt {margin:0 0 3px;font-size:12px;letter-spacing:.085em}
+    .rs .rs-question {font-size:clamp(18px,5.35vw,22px)}
+    .rs .rs-alert {padding:14px}
+    .rs .rs-alert h2 {font-size:17px}
+  }
+  @page {size:A4 portrait;margin:9mm 10mm}
+  @media print {
+    html,body {background:#fff!important;padding:0!important;margin:0!important;display:block!important}
+    #site,#pie,.rs .rs-save,.rs .rs-links {display:none!important}
+    .rs {width:100%;max-width:none;margin:0;border:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:10.4pt;line-height:1.29}
+    .rs .rs-supra {font-size:8.4pt}
+    .rs .rs-print {display:inline}
+    .rs .rs-head {margin:6px 0 12px}
+    .rs h1 {font-size:27pt}
+    .rs .rs-question {font-size:15pt}
+    .rs .rs-start {gap:12px;padding:10px 12px;font-size:9.8pt}
+    .rs .rs-start p+p {padding-left:12px}
+    .rs .rs-row {grid-template-columns:104px 1fr;gap:14px;padding:6px 0}
+    .rs .rs-name {margin-bottom:5px}
+    .rs .rs-data dt span {box-shadow:none;background:#ffebaf}
+    .rs h2 {font-size:14.5pt}
+    .rs .rs-data {gap:14px}
+    .rs .rs-data dt {margin-bottom:3px;font-size:7.8pt}
+    .rs .rs-alert {padding:10px 12px;gap:14px;font-size:9.8pt}
+    .rs .rs-alert h2 {font-size:12pt;max-width:150px}
+    .rs .rs-credit {font-size:8.6pt;margin-top:9px}
+  }
+</style>
+</head>
+<body>
+<header id="site" data-view="resumen"></header>
+<main class="rs">
+  <div class="rs-supra">
+    <span>Guardia de adultos &nbsp; / &nbsp; Resumen visual</span>
+    <span class="rs-print">Seis regiones &nbsp; · &nbsp; Una hoja</span>
+    <a class="rs-save" href="resumen.pdf" download>
+      <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+      <span>Descargar PDF</span>
+    </a>
+  </div>
+  <div class="rs-head">
+    <h1>Traumatología para R1</h1>
+    <p class="rs-question">¿Qué puedes pasar por alto?</p>
+  </div>
+  <section class="rs-start" aria-label="Prioridades de la guardia">
+    <p><b>Prioriza la vida.</b> En trauma mayor, controla la hemorragia catastrófica y sigue el ABCDE con el equipo.</p>
+    <p><b>Compara ambos lados.</b> Revisa la piel, los pulsos, la perfusión, la sensibilidad y la fuerza.</p>
+    <p><b>Registra la hora.</b> Repite el examen neurovascular tras inmovilizar o reducir y ante cualquier cambio.</p>
+  </section>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:0% 0%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>01</small>Mano y miembro superior</h2>
+        <div class="rs-links"><a href="pizarra.html?area=0" aria-label="Pizarra de mano y miembro superior">Pizarra</a><a href="index.html?area=0" aria-label="Tarjetas de mano y miembro superior">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>Tras caer sobre la mano, palpa la <strong>tabaquera anatómica</strong> y el tubérculo del escafoides.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>La primera radiografía puede ocultar una fractura de escafoides.</dd></div>
+        <div><dt>Decisión</dt><dd>Si persiste la sospecha, coloca una férula de muñeca y gestiona una resonancia temprana.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:50% 0%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>02</small>Hombro deportivo</h2>
+        <div class="rs-links"><a href="pizarra.html?area=1" aria-label="Pizarra de hombro deportivo">Pizarra</a><a href="index.html?area=1" aria-label="Tarjetas de hombro deportivo">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>Revisa los pulsos. Para evaluar el <strong>nervio axilar</strong>, prueba el tacto sobre el deltoides.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>La rotación interna fija sugiere luxación posterior, a veces invisible en la vista frontal.</dd></div>
+        <div><dt>Decisión</dt><dd>Solicita valoración urgente y una proyección axilar o en Y escapular sin forzar el brazo.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:100% 0%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>03</small>Rodilla deportiva</h2>
+        <div class="rs-links"><a href="pizarra.html?area=2" aria-label="Pizarra de rodilla deportiva">Pizarra</a><a href="index.html?area=2" aria-label="Tarjetas de rodilla deportiva">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>¿La rodilla <strong>«se salió y volvió»</strong>? Evalúa los pulsos, la perfusión, la fuerza y la sensibilidad distal.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>El pie puede tener pulso pese a una lesión de la arteria poplítea.</dd></div>
+        <div><dt>Decisión</dt><dd>Si sospechas luxación tibiofemoral, avisa de inmediato, activa la vía vascular y reevalúa.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:0% 100%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>04</small>Pie y tobillo</h2>
+        <div class="rs-links"><a href="pizarra.html?area=3" aria-label="Pizarra de pie y tobillo">Pizarra</a><a href="index.html?area=3" aria-label="Tarjetas de pie y tobillo">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>En la <strong>prueba de Thompson</strong>, la falta de flexión plantar al comprimir la pantorrilla sugiere rotura.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>Puede persistir algo de flexión plantar voluntaria aunque el Aquiles esté roto.</dd></div>
+        <div><dt>Decisión</dt><dd>Si sospechas rotura, inmoviliza en flexión plantar y pide valoración traumatológica inmediata.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:50% 100%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>05</small>Cadera</h2>
+        <div class="rs-links"><a href="pizarra.html?area=4" aria-label="Pizarra de cadera">Pizarra</a><a href="index.html?area=4" aria-label="Tarjetas de cadera">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>En una persona mayor tras una caída, busca <strong>dolor inguinal</strong>, acortamiento y rotación externa.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>Una fractura impactada puede permitir algunos pasos y pasar inadvertida en la radiografía.</dd></div>
+        <div><dt>Decisión</dt><dd>Si la sospecha persiste con radiografías normales, evita el apoyo, da analgesia y pide resonancia.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="rs-row">
+    <div class="rs-img" style="--rs-pos:100% 100%" aria-hidden="true"></div>
+    <div class="rs-entry">
+      <div class="rs-name">
+        <h2><small>06</small>Columna vertebral</h2>
+        <div class="rs-links"><a href="pizarra.html?area=5" aria-label="Pizarra de columna vertebral">Pizarra</a><a href="index.html?area=5" aria-label="Tarjetas de columna vertebral">Tarjetas</a></div>
+      </div>
+      <dl class="rs-data">
+        <div><dt>Exploración</dt><dd>En la lumbociática, busca dificultad nueva para <strong>orinar</strong> o pérdida de sensibilidad perineal.</dd></div>
+        <div><dt><span>Trampa clínica</span></dt><dd>Un residuo posmiccional menor de 200 mL no descarta un síndrome de cauda equina.</dd></div>
+        <div><dt>Decisión</dt><dd>Ante síntomas de alarma, activa la vía de cauda equina y solicita resonancia de emergencia.</dd></div>
+      </dl>
+    </div>
+  </article>
+  <aside class="rs-alert">
+    <h2><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.7a1.2 1.2 0 0 1 2 0l9 15.5A1.2 1.2 0 0 1 21 21H3a1.2 1.2 0 0 1-1-1.8zM12 9v5m0 3v.1"/></svg>Avisa de inmediato</h2>
+    <p>Una extremidad fría o con pulsos asimétricos sugiere <b>isquemia</b>. Una herida junto al foco puede indicar <b>fractura abierta</b>. El dolor desproporcionado que aumenta al estirar pasivamente el músculo sugiere <b>síndrome compartimental</b>, incluso con pulso.</p>
+  </aside>
+  <div class="rs-credit">
+    <span>Material de estudio para residentes. Aplica el protocolo local y solicita supervisión.</span>
+    <span class="rs-print"><a href="https://drabellone.github.io/hand-surgery-2027/traumatologia-r1/resumen.html#fuentes">Fuentes y material interactivo</a></span>
+  </div>
+</main>
+<footer id="pie"></footer>
+</body>
+</html>

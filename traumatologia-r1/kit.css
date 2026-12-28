@@ -1,0 +1,55 @@
+@font-face{font-family:Kalam;src:url("kalam.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#f6f7f4;color:#142f43}
+:focus-visible{outline:3px solid #c36524;outline-offset:4px}
+#site,#pie{font:normal 15px/1.45 "Segoe UI",system-ui,sans-serif;color:#142f43;letter-spacing:0;text-align:left}
+#site a,#pie a{font:inherit;color:inherit;text-underline-offset:3px}
+#site button,#pie button{font:inherit;cursor:pointer}
+#site{background:#fff;border-bottom:1px solid #d9e2e0}
+#site .kit-row,#pie .kit-foot{max-width:1140px;margin:auto;padding:0 28px}
+#site .kit-row{display:flex;align-items:center;gap:24px;min-height:75px;justify-content:space-between}
+#site .kit-brand{display:flex;align-items:center;gap:10px;font:700 20px/1.15 Georgia,serif;text-decoration:none;letter-spacing:-.5px}
+#site .kit-brand i{color:#fff;border-radius:11px 4px 11px 4px;display:grid;place-items:center;background:#0b6664;width:42px;height:42px;font:400 23px/1 Kalam,Georgia,serif;padding-top:4px;transform:rotate(-4deg)}
+#site .kit-brand small{display:block;letter-spacing:1.65px;font:600 10px/1.4 "Segoe UI",system-ui,sans-serif;text-transform:uppercase;color:#567174;margin-top:3px}
+#site .kit-nav{display:flex;gap:8px;align-items:center;padding:0;margin:0;flex-direction:row}
+#site .kit-nav a,#site .kit-share{display:flex;align-items:center;justify-content:center;gap:7px;padding:10px 15px;border-radius:9px;font-size:15px;font-weight:600;text-decoration:none;min-height:43px}
+#site .kit-nav a{color:#465f69}
+#site .kit-nav a[aria-current]{background:#e3f2ee;color:#08605f}
+#site .kit-nav a:hover,#site .kit-share:hover{background:#f1f6f4;color:#064e50}
+#site .kit-share{background:#fff;border:1px solid #c3d4cf;color:#115a5a}
+#site svg,#pie svg{height:18px;width:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#site .kit-note{position:fixed;bottom:1em;left:50%;transform:translateX(-50%);color:white;background:#163547;padding:11px 16px;z-index:100;border-radius:8px;font-size:15px;box-shadow:0 4px 20px #1d3c4824}
+#site .kit-note:empty{display:none}
+#pie{margin-top:32px}
+#pie .kit-line{border-top:1px solid #cddad5;display:flex;gap:24px;align-items:center;justify-content:space-between;padding:22px 0}
+#pie .kit-line div{display:flex;gap:22px;flex-wrap:wrap}
+#pie .kit-line a{font-weight:600;text-decoration:none;color:#08605f;display:flex;align-items:center;gap:6px}
+#pie a:hover{text-decoration:underline}
+#pie details{border:0;background:none;padding:0;margin:0}
+#pie summary{cursor:pointer;line-height:1.65;font-weight:600}
+#pie .kit-bib[open] summary{margin-bottom:10px}
+#pie .kit-bib ol{font-size:14px;line-height:1.6;margin:0;padding:0 0 0 22px}
+#pie .kit-bib li{margin-bottom:4px}
+#pie .kit-bib a{color:#206575}
+#pie .kit-bib{scroll-margin-top:20px;margin:0 0 18px}
+#pie .kit-bib h3{font-size:15px;font-weight:650;margin:13px 0 5px}
+#pie .kit-sources{columns:2;column-gap:35px}
+#pie .kit-sources section{break-inside:avoid;padding-block:2px}
+#pie .kit-small{padding:14px 0 24px;border-top:1px solid #d9e3df;color:#526972;font-size:13px;line-height:1.5;margin:0}
+@media(max-width:880px){
+#site .kit-row{gap:8px}#site .kit-nav{gap:2px}#site .kit-nav a,#site .kit-share{padding:8px 10px;font-size:14px}
+#site .kit-row,#pie .kit-foot{padding-inline:16px}}
+@media(max-width:740px){
+#site .kit-row{display:grid;grid-template-columns:1fr auto;padding:12px 16px 8px;row-gap:11px}
+#site .kit-brand{font-size:19px}
+#site .kit-brand small{font-size:9px}
+#site .kit-brand i{width:36px;height:36px;font-size:21px}
+#site .kit-nav{grid-column:1/-1;grid-row:2;justify-content:space-between}
+#site .kit-nav a{flex:1;gap:5px;padding:8px 3px;min-height:42px}
+#site .kit-share{font-size:13px;padding:8px;min-height:40px}
+#pie .kit-line{display:block;padding:16px 0}
+#pie .kit-line div{margin-top:12px;gap:13px}#pie .kit-sources{columns:1}}
+@media(max-width:370px){
+#site .kit-row{padding-inline:10px}#site .kit-share svg{display:none}#site .kit-nav a{font-size:13px}#site .kit-nav svg{width:16px}}
+@media print{#site,#pie{display:none!important}}
+

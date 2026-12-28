@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b6664">
+<meta property="og:title" content="Traumatología para R1 · Tarjetas y casos clínicos">
+<meta property="og:description" content="Seis áreas de traumatología de adultos para repasar en la guardia.">
+<meta property="og:image" content="https://drabellone.github.io/hand-surgery-2027/traumatologia-r1/atlas.jpg">
+<meta property="og:image:alt" content="Ilustraciones de las seis áreas de estudio">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230b6664'/%3E%3Ctext x='6' y='33' font-family='Georgia' font-size='26' font-weight='bold' fill='white'%3ER1%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traumatología para R1 · Tarjetas y casos de guardia</title>
+<meta name="description" content="Practica con 36 tarjetas ilustradas, seis casos clínicos, una pizarra interactiva y un resumen para guardias de traumatología de adultos.">
+<link rel="stylesheet" href="kit.css">
+<script src="kit.js" defer></script>
+<script src="practica.js" defer></script>
+<style>
+.st{max-width:1140px;margin:36px auto 0;padding:0 28px;line-height:1.48}
+.st h1,.st h2,.st p{margin:0}.st button,.st select{font:inherit;color:inherit;cursor:pointer}
+.st a{color:#08605f;text-underline-offset:3px}
+.st [hidden]{display:none!important}
+.st .intro{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:25px}
+.st h1{font:700 clamp(33px,4vw,50px)/1.18 Georgia,serif;letter-spacing:-.045em}
+.st .intro p{margin-top:6px;color:#48636e}
+.st .hint{background:linear-gradient(178deg,transparent 54%,#ffe3a6 54% 83%,transparent 84%);font:400 clamp(20px,2.1vw,27px)/1.5 Kalam,cursive;transform:rotate(-2deg);color:#086b69}
+.st .grid{display:grid;grid-template-columns:255px minmax(0,1fr);gap:25px}
+.st .picker{padding:15px 0 0}
+.st .picker h2{font-size:12px;letter-spacing:.1em;color:#526c74;text-transform:uppercase;margin:0 0 12px 14px}
+.st .lists{display:grid;gap:5px}
+.st .lists button{background:none;display:flex;text-align:left;align-items:center;gap:10px;border:0;border-radius:8px;font-size:15px;font-weight:550;min-height:43px;padding:7px 12px}
+.st .lists button:hover{background:#e8eeea}
+.st .lists button[aria-pressed="true"]{background:#0b6664;color:#fff;font-weight:650}
+.st .lists b{font-weight:500;min-width:23px;text-align:center;font-variant-numeric:tabular-nums;font-size:13px;margin-left:auto}
+.st .lists i{font:400 16px/1 Kalam,cursive;width:21px;display:block;opacity:.85;padding-top:3px}
+.st .lists .first{margin-top:10px;position:relative}
+.st .lists .first:before{content:'';display:block;position:absolute;top:-8px;left:10px;right:10px;border-top:1px solid #d2dfda}
+.st .mobile{display:none}.st .mobile select{background:white;border-radius:9px;min-height:46px;padding:6px 10px;max-width:100%;width:100%;font-weight:600;font-size:16px;border:1px solid #b2cbc3}
+.st .board{background:#fff;box-shadow:0 6px 25px #17343808;border-radius:17px;border:1px solid #d6e2df;padding:25px 32px 23px;align-self:start}
+.st .meta,.st .actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.st .meta{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;color:#47616c}
+.st .meta span:first-child{color:#096764}
+.st progress{display:block;appearance:none;width:100%;height:5px;margin-top:13px;overflow:hidden;border-radius:5px;border:0;background:#e7efec}
+.st ::-webkit-progress-bar{background:#e7efec}.st ::-webkit-progress-value{background:#258078;border-radius:5px}
+.st ::-moz-progress-bar{background:#258078}
+.st .face{display:grid;grid-template-columns:minmax(130px,29%) minmax(0,1fr);gap:5%;padding:28px 0;align-items:center;min-height:267px}
+.st .picture{width:100%;aspect-ratio:1;background-image:url(atlas.jpg);background-size:300% 200%;background-repeat:no-repeat}
+.st #label{font:400 21px/1.3 Kalam,cursive;margin-bottom:7px;color:#0a6867}
+.st .test h2{font:700 clamp(23px,2.1vw,31px)/1.24 Georgia,serif;letter-spacing:-.025em;text-wrap:pretty}
+.st .back{border-top:1px dashed #bdd2ce;padding:21px 0 25px}
+.st .back strong{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#086b69;margin:0 0 6px}
+.st #answer{font-size:18px;line-height:1.54}
+.st .refs{display:flex;flex-wrap:wrap;gap:7px 14px;font-size:13px;margin:12px 0 0}
+.st .actions{border-top:1px solid #dce6e2;padding-top:20px}
+.st .actions button{border:1px solid #c4d7d1;border-radius:9px;padding:12px 20px;font-weight:650;font-size:16px;line-height:1.3;min-height:47px;background:#fff;color:#1a5255}
+.st .actions button:hover{background:#eef4f0}
+.st .actions .major{margin-left:auto;background:#086b69;color:white;border-color:#086b69}.st .actions .major:hover{background:#065250}
+.st .actions #later{border-color:transparent;font-weight:550;padding-left:0;padding-right:6px;color:#4a606f}
+.st .more{display:flex;flex-wrap:wrap;justify-content:space-between;margin:17px 3px 0;font-size:14px;gap:12px}.st .more a{font-weight:600;text-decoration:none}
+.st .more a:hover{text-decoration:underline}
+.st .done{padding:52px 0}
+.st .done p{margin:10px 0}
+@media(max-width:920px){.st .grid{grid-template-columns:205px minmax(0,1fr);gap:16px}.st .board{padding:20px}.st .lists button{font-size:14px;gap:5px;padding:8px}.st .hint{display:none}.st .lists i{display:none}}
+@media(max-width:780px){.st{margin:23px auto 0;padding:0 16px}.st .grid{display:block}.st .picker{padding:0;margin-bottom:15px}.st .picker .lists,.st .picker h2{display:none}.st .mobile{display:block}.st .intro{margin-bottom:18px}.st .intro p{font-size:15px}.st .face{min-height:225px}}
+@media(max-width:540px){.st .board{padding:17px}.st .face{grid-template-columns:1fr;gap:12px;padding:14px 0 24px}.st .picture{max-width:142px;margin:auto}.st #label{font-size:19px;margin-bottom:3px}.st .test h2{font-size:23px}.st .meta{font-size:13px}.st .actions button{padding:11px 13px;font-size:15px}.st .actions{padding-top:14px}.st .more{font-size:13px}.st #answer{font-size:17px}}
+@media(max-width:390px){.st{padding:0 12px}.st .actions button{font-size:14px;padding:12px 9px}.st .board{padding:14px}.st .picture{max-width:118px}.st .test h2{font-size:21px}}
+</style>
+</head>
+<body>
+<header id="site" data-view="tarjetas"></header>
+<main class="st">
+  <div class="intro"><div><h1>Traumatología para R1</h1><p>36 tarjetas y 6 casos clínicos para practicar decisiones de guardia.</p></div><span class="hint">Primero, responde en voz alta.</span></div>
+  <div class="grid">
+    <aside class="picker" aria-label="Selección de preguntas">
+      <h2>Elige una serie</h2><div class="lists" id="groups"></div>
+      <div class="mobile"><select id="select" aria-label="Elegir una serie de preguntas"></select></div>
+    </aside>
+    <div>
+      <section class="board" aria-label="Práctica de guardia">
+        <div class="meta"><span id="count"></span><span id="pending"></span></div>
+        <progress id="bar" value="0" max="36" aria-label="Preguntas respondidas"></progress>
+        <div class="test" aria-live="polite">
+          <div class="face" id="front"><div class="picture" aria-hidden="true"></div>
+            <div><p id="label"></p><h2 id="question"></h2></div>
+          </div>
+          <div class="back" id="back" hidden><strong>Respuesta</strong><p id="answer"></p><div class="refs"></div></div>
+          <div class="done" id="done" hidden><h2 id="headline"></h2><p id="total"></p></div>
+        </div>
+        <div class="actions">
+          <button id="later" hidden>Dejar para el final</button>
+          <button id="show" class="major" hidden>Ver respuesta</button>
+          <button id="review" hidden>Repasar</button>
+          <button id="knew" class="major" hidden>Lo sabía</button>
+          <button id="restart" hidden>Nueva ronda</button>
+          <button id="repeat" class="major" hidden>Repetir pendientes</button>
+        </div>
+        <noscript>Para responder las tarjetas, activa JavaScript o consulta el <a href="cuaderno.pdf">cuaderno de guardia</a>.</noscript>
+      </section>
+      <div class="more"><a id="go" href="pizarra.html">Pizarra de la región →</a><a id="notes" href="cuaderno.pdf">Ver apunte →</a></div>
+    </div>
+  </div>
+</main>
+<footer id="pie"></footer>
+</body>
+</html>

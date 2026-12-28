@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b6664">
+<meta property="og:title" content="Traumatología para R1 · Pizarra de guardia">
+<meta property="og:description" content="Seis áreas de traumatología de adultos para repasar en la guardia.">
+<meta property="og:image" content="https://drabellone.github.io/hand-surgery-2027/traumatologia-r1/atlas.jpg">
+<meta property="og:image:alt" content="Ilustraciones de las seis áreas de estudio">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230b6664'/%3E%3Ctext x='6' y='33' font-family='Georgia' font-size='26' font-weight='bold' fill='white'%3ER1%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traumatología para R1 · Pizarra de guardia</title>
+<meta name="description" content="Seis casos de traumatología de adultos para resolver en clase. Elige una región, marca las pistas y revela la conducta inicial.">
+<link rel="stylesheet" href="kit.css">
+<script defer src="kit.js"></script>
+<style>
+#wb{--ink:#142f43;--jade:#006e64;--red:#ac3824;--blue:#2257aa;--edge:#c8d5d3;--hand:'Kalam','Segoe Print',cursive;max-width:1140px;margin:0 auto;padding:26px 22px 34px;color:var(--ink)}
+#wb :is(h1,h2,h3,p){margin:0}
+#wb :is(button,a){font:inherit;color:inherit;text-decoration:none;box-sizing:border-box;touch-action:manipulation}
+#wb button{background:none;cursor:pointer;border:0;padding:0}
+#wb button:disabled{cursor:default;opacity:.42}
+#wb :focus-visible{outline:3px solid #176bdb;outline-offset:3px}
+#wb .wb-title,#wb .wb-tabs,#wb .wb-tools,#wb .wb-buttons,#wb .wb-linkbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#wb .wb-title,#wb .wb-linkbar{justify-content:space-between}
+#wb h1{font-size:clamp(1.7rem,3.5vw,2.25rem);line-height:1.18;letter-spacing:-.035em}
+#wb .wb-sub{margin:6px 0 0;color:#476072;line-height:1.45}
+#wb .wb-tabs{margin:18px 0;gap:6px}
+#wb .wb-tabs a{font-size:.92rem;min-height:40px;padding:8px 13px;border:1px solid var(--edge);border-radius:23px;display:flex;align-items:center;justify-content:center;gap:8px;background:white;font-weight:600}
+#wb .wb-tabs a[aria-current=page]{background:var(--ink);color:white;border-color:var(--ink)}
+#wb .wb-tabs a span{font:400 1rem/1 var(--hand);opacity:.84}
+#wb .wb-tabs a:hover,#wb .wb-tools button:not(:disabled):hover,#wb .wb-print:hover{box-shadow:0 0 0 2px #83bcb5}
+#wb .wb-tools{gap:7px;padding:9px 12px;background:#edf3f1;border-radius:14px 14px 0 0;border:1px solid var(--edge);border-bottom:0}
+#wb .wb-tools button,#wb .wb-print,#wb .wb-buttons button,#wb .wb-linkbar a{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:600;font-size:.92rem;border-radius:9px;padding:8px 11px;border:1px solid var(--edge);background:#fff;min-height:40px}
+#wb .wb-tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+#wb .wb-tools .wb-nib{width:40px;padding:0}
+#wb .wb-tools .wb-nib i{display:block;width:21px;height:21px;background:var(--nib);border-radius:50%;box-shadow:inset 0 0 0 2px white}
+#wb .wb-tools .wb-nib[aria-pressed=true] i:after{content:'';display:block;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:translate(7px,3px) rotate(45deg)}
+#wb .wb-tools .wb-right{margin-left:auto}
+#wb .wb-tools svg,#wb .wb-print svg,#wb .wb-buttons svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+#wb .wb-hint{font-size:.83rem;color:#405968;flex:1 1 200px;margin:0 8px}
+#wb .wb-board{position:relative;border:1px solid var(--edge);border-radius:0 0 14px 14px;background:#fff radial-gradient(#99adb641 .85px,transparent 1px) 1px 0/18px 18px;box-shadow:0 3px 0 #cfdbd7,0 14px 25px #173c4408;padding:16px 36px 24px}
+#wb .wb-case{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,23%);align-items:center;gap:30px}
+#wb .wb-pic{width:min(100%,212px);aspect-ratio:1;background:url('atlas.jpg') 0% 0%/300% 200% no-repeat;mix-blend-mode:multiply;justify-self:center}
+#wb .wb-kicker{display:flex;align-items:center;gap:10px;color:var(--jade);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.77rem}
+#wb .wb-kicker:before{content:'';display:inline-block;width:28px;height:3px;background:var(--jade);border-radius:99px;transform:rotate(-3deg)}
+#wb h2{font:400 clamp(2rem,4.4vw,3.05rem)/1.16 var(--hand);width:fit-content;margin:9px 0;color:var(--ink);letter-spacing:-.025em;background:linear-gradient(transparent 64%,#fbdf78ac 65%,#ffe996c7 85%,transparent 86%);transform:rotate(-1.1deg)}
+#wb #wb-question{max-width:64ch;font-size:clamp(1.04rem,2vw,1.26rem);font-weight:500;line-height:1.45}
+#wb .wb-steps{display:grid;grid-template-columns:1fr 1fr 1.16fr;gap:48px;margin:10px 0 22px;padding-top:16px;border-top:2px dashed #b0c2c7}
+#wb .wb-step{position:relative;--pen:var(--jade)}
+#wb .wb-step:nth-child(2){--pen:var(--blue)}
+#wb .wb-step:last-child{--pen:#834783}
+#wb .wb-step h3,#wb .wb-alert h3{color:var(--pen);font:400 1.62rem/1.25 var(--hand);display:flex;align-items:center;gap:10px}
+#wb .wb-num{width:31px;height:31px;display:inline-grid;place-items:center;border:2px solid currentColor;border-radius:52% 46% 54% 45%;transform:rotate(-7deg);font:400 1.25rem/1.55 var(--hand)}
+#wb .wb-step .wb-arrow{position:absolute;right:-40px;top:4px;width:43px;height:28px;fill:none;stroke:var(--pen);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+#wb .wb-result{display:grid;margin-top:10px;font-size:1rem;line-height:1.44}
+#wb .wb-result>*{grid-area:1/1}
+#wb .wb-answer strong{font-weight:700;color:var(--pen)}
+#wb .wb-cover{visibility:hidden;font:400 1.24rem/1.4 var(--hand);color:#465f75;align-self:start}
+#wb .wb-cover:after{content:'';display:block;border-bottom:2px dashed #adc2ce;margin-top:11px;max-width:230px}
+#wb .wb-hidden .wb-answer,#wb .wb-alert.wb-hidden{visibility:hidden}
+#wb .wb-hidden .wb-cover{visibility:visible}
+#wb .wb-alert{--pen:var(--red);background:#fff2ed;border-left:4px solid #d65c3f;display:flex;align-items:center;gap:20px;padding:12px 17px;border-radius:3px 10px 10px 3px}
+#wb .wb-alert h3{font-size:1.33rem;flex-shrink:0}
+#wb .wb-alert p{font-size:.98rem;line-height:1.42}
+#wb .wb-alert.wb-hidden{display:none}
+#wb #wb-ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#wb .wb-drawing #wb-ink{pointer-events:auto;touch-action:none;cursor:crosshair;user-select:none}
+#wb .wb-drawing{user-select:none;-webkit-user-select:none}
+#wb .wb-buttons{margin:19px 0 23px;gap:10px}
+#wb .wb-buttons button,#wb .wb-linkbar a{padding:10px 16px;min-height:44px}
+#wb .wb-buttons #wb-next,#wb .wb-linkbar a:first-child{background:var(--jade);border-color:var(--jade);color:white}
+#wb .wb-buttons #wb-next:hover,#wb .wb-linkbar a:first-child:hover{background:#00554f}
+#wb .wb-buttons button:hover:not(:disabled),#wb .wb-linkbar a:hover{box-shadow:0 0 0 2px #73b6b1}
+#wb .wb-buttons #wb-progress{margin-left:auto;font-weight:600;color:#466072;font-size:.93rem}
+#wb .wb-notes{border-top:1px solid var(--edge);padding-top:14px}
+#wb .wb-notes summary{font-size:1.06rem;cursor:pointer;font-weight:700;padding:4px 0}
+#wb .wb-points{display:grid;gap:24px;grid-template-columns:repeat(3,1fr);margin-top:13px}
+#wb .wb-points h3{font-size:1.04rem;color:var(--jade);margin-bottom:4px}
+#wb .wb-points p{line-height:1.5;font-size:.96rem}
+#wb .wb-linkbar{justify-content:flex-start;margin-top:20px}
+#wb [hidden]{display:none!important}
+@media(max-width:850px){
+ #wb{padding:21px 16px 30px}
+ #wb .wb-board{padding:17px 22px 20px}
+ #wb .wb-case{gap:16px;grid-template-columns:minmax(0,1fr) 22%}
+ #wb .wb-steps{gap:35px}
+ #wb .wb-step .wb-arrow{width:32px;right:-26px}
+ #wb .wb-step h3,#wb .wb-alert h3{font-size:1.28rem;gap:6px}
+ #wb .wb-num{font-size:1rem;width:25px;height:25px}
+ #wb .wb-hint{order:5;flex:1 0 100%;margin:0}
+ #wb .wb-buttons #wb-progress{font-size:.84rem}
+}
+@media(max-width:700px){
+ #wb .wb-print{padding:9px}
+ #wb .wb-print span{display:none}
+ #wb .wb-title{display:grid;grid-template-columns:1fr auto;align-items:start}
+ #wb .wb-sub{font-size:.94rem}
+ #wb .wb-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:14px 0}
+ #wb .wb-tabs a{font-size:.84rem;padding:6px 3px;gap:4px}
+ #wb .wb-tabs a span{display:none}
+ #wb .wb-tools{padding:8px;gap:6px}
+ #wb .wb-tools button:not(.wb-nib){width:40px;padding:0}
+ #wb .wb-tools button span{display:none}
+ #wb .wb-hint{font-size:.82rem}
+ #wb .wb-board{padding:15px 18px 19px}
+ #wb .wb-case{grid-template-columns:minmax(0,1fr) 27%;gap:6px 8px}
+ #wb .wb-case-copy{display:contents}
+ #wb .wb-kicker{align-self:end;font-size:.7rem}
+ #wb .wb-pic{grid-area:1/2/3/3;max-width:140px}
+ #wb h2{align-self:start;margin:1px 0 5px;font-size:clamp(1.65rem,6.5vw,2.14rem)}
+ #wb #wb-question{grid-column:1/-1;font-size:1.04rem;line-height:1.38}
+ #wb .wb-steps,#wb .wb-points{grid-template-columns:1fr;gap:15px;margin:15px 0 8px;padding-top:13px}
+ #wb .wb-step h3{font-size:1.42rem;gap:10px}
+ #wb .wb-step .wb-arrow{top:auto;bottom:5px;right:auto;left:-3px;height:22px;transform:rotate(100deg)}
+ #wb .wb-result{margin:4px 0 0 35px;display:block;font-size:.98rem;min-height:42px}
+ #wb .wb-cover,#wb .wb-hidden .wb-answer{display:none}
+ #wb .wb-hidden .wb-cover{display:block;font-size:1.12rem}
+ #wb .wb-cover:after{margin-top:4px}
+ #wb .wb-alert{display:block;margin-top:16px}
+ #wb .wb-alert h3{margin-bottom:5px}
+ #wb .wb-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 19px}
+ #wb .wb-buttons #wb-next{grid-column:1/-1}
+ #wb .wb-buttons button,#wb .wb-linkbar a{font-size:.9rem;padding:8px 10px}
+ #wb .wb-buttons #wb-progress{grid-column:1/-1;justify-self:center;margin:0}
+ #wb .wb-linkbar a{flex-grow:1}
+}
+@media(max-width:370px){
+ #wb{padding:14px 9px 20px}
+ #wb .wb-tools{gap:3px;padding:6px}
+ #wb .wb-tools button{max-width:37px}
+ #wb .wb-tabs a{font-size:.79rem}
+}
+@media print{
+ @page{size:A4 portrait;margin:13mm}
+ html,body{background:white!important;color:#142f43!important}
+ #site,#pie,#wb .wb-tabs,#wb .wb-title,#wb .wb-tools,#wb .wb-buttons,#wb .wb-linkbar,#wb #wb-ink,#wb .wb-cover{display:none!important}
+ #wb{padding:0!important;width:100%;font-size:10pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #wb .wb-board{padding:12pt 14pt;border-radius:10px;box-shadow:none}
+ #wb .wb-case{display:grid;grid-template-columns:1fr 126pt;gap:8pt}
+ #wb .wb-case-copy{display:block}
+ #wb .wb-pic{grid-area:auto;width:126pt}
+ #wb h2{font-size:24pt}
+ #wb .wb-steps{grid-template-columns:1fr;gap:10pt}
+ #wb .wb-result{margin:4pt 0 0 27pt;display:block;min-height:0}
+ #wb .wb-step .wb-arrow{top:auto;bottom:-2pt;left:-3px;width:30px;height:20px;transform:rotate(90deg)}
+ #wb .wb-step h3{font-size:15pt}
+ #wb .wb-alert,#wb .wb-hidden .wb-answer{display:block!important;visibility:visible!important}
+ #wb .wb-alert{margin-top:14pt}
+ #wb .wb-notes{margin-top:11pt;padding-top:4pt}
+ #wb .wb-notes summary{list-style:none;font-size:12pt}
+ #wb .wb-points{grid-template-columns:1fr;gap:7pt;padding-top:0;margin:5pt 0}
+ #wb .wb-points h3{font-size:11pt;margin-bottom:0}
+ #wb .wb-board p,#wb .wb-points p,#wb #wb-question{font-size:10.5pt;line-height:1.36}
+ #wb .wb-points article{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header id="site" data-view="pizarra"></header>
+<main id="wb">
+ <div class="wb-title">
+   <div><h1>Pizarra de guardia</h1><p class="wb-sub">Lee el caso y propón una conducta antes de revelar la respuesta.</p></div>
+   <button class="wb-print" type="button" id="wb-print" title="Imprimir la clase completa sin anotaciones" aria-label="Imprimir la clase completa sin anotaciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 18H3V9h18v9h-3M6 14h12v7H6zM17 11.5h1"/></svg><span>Imprimir clase</span></button>
+ </div>
+ <nav class="wb-tabs" id="wb-tabs" aria-label="Regiones de la pizarra"></nav>
+ <div class="wb-tools" role="group" aria-label="Herramientas de dibujo">
+   <button id="wb-move" type="button" aria-pressed="true" title="Navegar sin dibujar" aria-label="Navegar sin dibujar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 6 17 2-7 7-3L4 3Zm8 10 7 7"/></svg><span>Navegar</span></button>
+   <button class="wb-nib" style="--nib:#165ada" aria-label="Marcador azul" title="Marcador azul" aria-pressed="false" type="button"><i></i></button>
+   <button class="wb-nib" style="--nib:#06816c" aria-label="Marcador verde" title="Marcador verde" aria-pressed="false" type="button"><i></i></button>
+   <button class="wb-nib" style="--nib:#d23225" aria-label="Marcador rojo" title="Marcador rojo" aria-pressed="false" type="button"><i></i></button>
+   <p class="wb-hint" id="wb-hint" aria-live="polite">Elige un color para dibujar sobre el caso.</p>
+   <button class="wb-right" id="wb-undo" type="button" aria-label="Deshacer último trazo" title="Deshacer último trazo" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 10l6 6M3 10h12c8 0 8 10 0 10h-4"/></svg><span>Deshacer</span></button>
+   <button id="wb-clear" type="button" aria-label="Borrar todos los trazos" title="Borrar todos los trazos" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 14 11-11 7 7-10 10H8l-5-6Zm5-5 7 7M9 20h12"/></svg><span>Borrar</span></button>
+ </div>
+ <section class="wb-board" id="wb-board" aria-labelledby="wb-area">
+   <div class="wb-case">
+     <div class="wb-case-copy"><p class="wb-kicker" id="wb-id"></p><h2 id="wb-area"></h2><p id="wb-question"></p></div>
+     <div class="wb-pic" aria-hidden="true"></div>
+   </div>
+   <div class="wb-steps" id="wb-steps" aria-live="polite"></div>
+   <aside class="wb-alert wb-hidden" id="wb-alert"><h3>¡Alerta de guardia!</h3><p id="wb-red"></p></aside>
+   <svg id="wb-ink" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg>
+ </section>
+ <div class="wb-buttons">
+   <button type="button" id="wb-next" aria-controls="wb-steps wb-alert"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button>
+   <button type="button" id="wb-all" aria-controls="wb-steps wb-alert">Mostrar todo</button>
+   <button type="button" id="wb-reset" aria-controls="wb-steps wb-alert">Reiniciar caso</button>
+   <span id="wb-progress" role="status"></span>
+ </div>
+ <details id="wb-notes" class="wb-notes"><summary>Tres puntos para discutir en clase</summary><div id="wb-points" class="wb-points"></div></details>
+ <div class="wb-linkbar"><a id="wb-practice" href="index.html">Practicar con tarjetas</a><a href="resumen.html">Ver resumen visual</a><a href="pizarra.pdf" download>Descargar los 6 casos en PDF</a></div>
+ <noscript>Activa JavaScript para usar la pizarra interactiva.</noscript>
+</main>
+<footer id="pie"></footer>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ 'use strict';
+ const root=document.getElementById('wb'), el=id=>document.getElementById('wb-'+id);
+ const cards=window.TRAUMA;
+ if(!Array.isArray(cards)||cards.length<6){
+   el('question').textContent='No se pudieron cargar los casos. Vuelve a abrir esta página con sus archivos de apoyo.';
+   return;
+ }
+ const query=new URLSearchParams(location.search).get('area');
+ const n=/^[0-5]$/.test(query||'')?Number(query):0;
+ const c=cards[n],names=['Mano y brazo','Hombro','Rodilla','Pie y tobillo','Cadera','Columna'];
+ const map=[
+   ['Dolor en la tabaquera.','Es el hueco dorsal de la base del pulgar. El dolor focal después de la caída mantiene la sospecha.','¿Qué hueso puede estar lesionado aunque no se vea el trazo?','Posible fractura oculta de escafoides.','Una radiografía inicial normal puede pasarla por alto.','¿Cómo protegerías la muñeca y cuándo la revisarías?','Inmoviliza la muñeca con férula.','Explica el riesgo y gestiona una resonancia temprana o una consulta especializada en el plazo de una semana.'],
+   ['Rotación interna fija.','Comprueba si el brazo quedó pegado al cuerpo y hay bloqueo de la rotación externa. Evita forzar el movimiento.','¿Qué tipo de luxación puede ocultarse en la vista frontal?','Posible luxación posterior.','Tras una convulsión, la posición del brazo hace que la radiografía frontal sea insuficiente para descartarla.','¿Qué proyección falta y a quién avisarías?','Pide valoración traumatológica urgente.','Completa las radiografías con una proyección axilar o en Y escapular, sin forzar el brazo.'],
+   ['Deformidad transitoria.','La inestabilidad marcada sigue siendo preocupante aunque la articulación haya vuelto a su posición.','¿Qué lesión sigue siendo peligrosa con un pulso presente?','Posible luxación tibiofemoral con reducción espontánea.','Puede dañar la capa interna de la arteria poplítea y provocar una obstrucción horas después.','¿Qué evaluación no puede esperar?','Activa el protocolo vascular de inmediato.','Avisa al equipo de trauma, repite el examen neurovascular y coordina una angiotomografía según el protocolo.'],
+   ['Equimosis plantar.','Tras una torsión, busca dolor e hinchazón en el mediopié y dificultad para apoyar.','¿Qué articulaciones pueden estar dañadas?','Posible lesión de Lisfranc.','Las articulaciones tarsometatarsianas pueden estar lesionadas aun si la radiografía sin carga parece normal.','¿Permitirías el apoyo? ¿Qué estudio pedirías?','Inmoviliza, evita el apoyo y pide valoración urgente.','La tomografía busca fracturas o desalineación sutil. La resonancia evalúa los ligamentos.'],
+   ['Dolor inguinal e incapacidad para apoyar.','La combinación tras una caída en una persona mayor justifica continuar el estudio.','¿Qué puede pasar inadvertido en las imágenes iniciales?','Posible fractura oculta de cadera.','Incluso una persona que camina unos pasos puede tener una fractura impactada.','¿Qué imagen priorizarías y cuál es la alternativa?','Evita el apoyo, indica analgesia y pide resonancia.','Según NICE, considera tomografía si la resonancia está contraindicada o no está disponible en 24 horas.'],
+   ['Debilidad en ambas manos.','Compara fuerza y sensibilidad de los dos lados y documenta los déficits con la hora de la exploración.','¿Qué lesión puede no verse en la tomografía?','Posible lesión medular cervical.','Una tomografía sin fracturas no descarta una lesión medular que explique el déficit neurológico.','¿Qué medida mantienes y qué estudio sigue?','Protege la columna y avisa de inmediato al equipo de columna.','Solicita una resonancia magnética tras la tomografía y repite la evaluación neurológica si hay cambios.']
+ ][n];
+ const node=(tag,cls,txt)=>{const t=document.createElement(tag);if(cls)t.className=cls;if(txt)t.textContent=txt;return t};
+ names.forEach((name,i)=>{
+   const a=node('a');a.href='?area='+i;
+   if(i===n)a.setAttribute('aria-current','page');
+   a.setAttribute('aria-label',cards[i].title);a.append(node('span','',('0'+(i+1))),name);el('tabs').append(a);
+ });
+ el('id').textContent='Trauma R1  ·  Caso 0'+(n+1);
+ el('area').textContent=c.title;el('question').textContent=c.case;
+ root.querySelector('.wb-pic').style.backgroundPosition=(n%3*50)+'% '+(n>2?100:0)+'%';
+ el('red').textContent=c.alarm;
+ el('practice').href='index.html?area='+n;
+ const arrow='<svg class="wb-arrow" viewBox="0 0 45 28" aria-hidden="true"><path d="M2 18Q14 4 40 12M32 3Q37 8 42 13L30 21"/></svg>';
+ const steps=['Pista clave','Sospecha','Conducta'].map((name,i)=>{
+   const item=node('article','wb-step'),title=node('h3'),result=node('div','wb-result'),answer=node('p','wb-answer');
+   title.append(node('span','wb-num',String(i+1)),name);item.append(title);
+   if(i<2)item.insertAdjacentHTML('beforeend',arrow);
+   answer.append(node('strong','',map[i*3]),' '+map[i*3+1]);result.append(answer);
+   if(i)result.append(node('p','wb-cover',map[i*3-1]));
+   item.append(result);el('steps').append(item);return item;
+ });
+ c.keys.forEach(([title,body],i)=>{
+   const article=node('article');
+   if(n===3&&i===0)body='En trauma agudo aislado con examen fiable, Ottawa orienta si pedir radiografías. No descarta lesiones ligamentosas. En las tarjetas de pie y tobillo puedes practicar los criterios de cada zona.';
+   article.append(node('h3','',title),node('p','',body));el('points').append(article);
+ });
+ let stage=1;
+ const show=s=>{
+   stage=s;
+   steps.forEach((step,i)=>step.classList.toggle('wb-hidden',i>=s));
+   el('alert').classList.toggle('wb-hidden',s<3);
+   el('next').querySelector('span').textContent=['','Revelar sospecha','Revelar conducta','Siguiente caso'][s];
+   el('all').disabled=s===3;el('reset').disabled=s===1;
+   el('progress').textContent='Paso '+s+' de 3';
+ };
+ show(1);
+ el('next').onclick=()=>stage<3?show(stage+1):location.assign('?area='+((n+1)%6));
+ el('all').onclick=()=>show(3);
+ el('reset').onclick=()=>show(1);
+ const notes=el('notes');let oldState=notes.open;
+ window.addEventListener('beforeprint',()=>{oldState=notes.open;notes.open=true});
+ window.addEventListener('afterprint',()=>{notes.open=oldState});
+ el('print').onclick=()=>window.print();
+ const svg=el('ink'),board=el('board'),pens=[el('move'),...root.querySelectorAll('.wb-nib')];
+ const anchors=[root.querySelector('.wb-case'),...steps,el('alert')];
+ const origin=new WeakMap();
+ svg.removeAttribute('viewBox');
+ function alignInk(){
+   const frame=svg.getBoundingClientRect();
+   if(!frame.width)return;
+   for(const stroke of svg.children){
+     const {anchor,x,y,width}=origin.get(stroke);
+     const box=anchor.getBoundingClientRect();
+     stroke.style.display=box.width?'':'none';
+     if(!box.width)continue;
+     const scale=box.width/width;
+     stroke.setAttribute('transform','translate('+(box.left-frame.left)+' '+(box.top-frame.top)+') scale('+scale+') translate('+(-x)+' '+(-y)+')');
+   }
+ }
+ const resizeInk=new ResizeObserver(alignInk);
+ [board,...anchors].forEach(a=>resizeInk.observe(a));
+ let color='',trace=null,pointer=null;
+ const sync=()=>{el('undo').disabled=el('clear').disabled=!svg.childElementCount};
+ function finish(){
+   if(pointer!==null&&svg.hasPointerCapture(pointer))svg.releasePointerCapture(pointer);
+   pointer=null;trace=null;sync();
+ }
+ const select=pen=>{
+   finish();color=pen.style.getPropertyValue('--nib');
+   pens.forEach(b=>b.setAttribute('aria-pressed',String(b===pen)));
+   board.classList.toggle('wb-drawing',!!color);
+   el('hint').textContent=color?'Trazos temporales. Usa el cursor para volver a navegar.':'Elige un color para dibujar sobre el caso.';
+ };
+ pens.forEach(b=>b.onclick=()=>select(b.getAttribute('aria-pressed')==='true'?pens[0]:b));
+ function point(e){
+   const box=svg.getBoundingClientRect();
+   return (e.clientX-box.left).toFixed(2)+' '+(e.clientY-box.top).toFixed(2);
+ }
+ svg.addEventListener('pointerdown',e=>{
+   if(!color||trace||!e.isPrimary||e.button!==0)return;
+   e.preventDefault();pointer=e.pointerId;svg.setPointerCapture(pointer);
+   trace=document.createElementNS('http://www.w3.org/2000/svg','path');
+   const frame=svg.getBoundingClientRect();
+   const anchor=anchors.find(a=>{
+      const r=a.getBoundingClientRect();
+      return r.width&&r.top<=e.clientY&&r.bottom>=e.clientY&&r.left<=e.clientX&&r.right>=e.clientX;
+   })||board;
+   const rect=anchor.getBoundingClientRect();
+   origin.set(trace,{anchor,x:rect.left-frame.left,y:rect.top-frame.top,width:rect.width});
+   const pos=point(e);
+   for(const [k,v] of Object.entries({stroke:color,'stroke-width':3.1,'stroke-linecap':'round','stroke-linejoin':'round','vector-effect':'non-scaling-stroke',fill:'none',d:'M'+pos+'L'+pos}))trace.setAttribute(k,v);
+   svg.append(trace);
+ });
+ svg.addEventListener('pointermove',e=>{if(e.pointerId===pointer&&trace)trace.setAttribute('d',trace.getAttribute('d')+'L'+point(e))});
+ ['pointerup','pointercancel','lostpointercapture'].forEach(evt=>svg.addEventListener(evt,e=>{if(e.pointerId===pointer)finish()}));
+ el('undo').onclick=()=>{finish();svg.lastElementChild?.remove();sync()};
+ el('clear').onclick=()=>{finish();svg.replaceChildren();sync()};
+ document.addEventListener('keydown',e=>{
+   if(e.key==='Escape'&&color)select(pens[0]);
+   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'&&color&&svg.childElementCount){e.preventDefault();el('undo').click()}
+ });
+});
+</script>
+</body>
+</html>
